@@ -1,4 +1,4 @@
-import io
+ыimport io
 import json
 import re
 import sys
