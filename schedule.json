@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "group": "МСР51/52",
+  "date": "2026-12-04",
+  "source_url": "https://ktps24.ru/upload/iblock/c80/hla3nahow2nnp7z2mfe9bapet4u9w3f6/04.12.2026-korpus-A.pdf",
+  "updated_at": "2026-12-03T13:00:21.711386Z",
+  "schedule": {
+    "type": "practice",
+    "group": "МСР51/52",
+    "raw_text": "МСР51/52 Учебная практика к.213",
+    "page": 1,
+    "words": [
+      {
+        "text": "МСР51/52",
+        "x": 14.28,
+        "y": 597.3
+      },
+      {
+        "text": "Учебная",
+        "x": 329.16,
+        "y": 598.04
+      },
+      {
+        "text": "практика",
+        "x": 360.68,
+        "y": 598.04
+      },
+      {
+        "text": "к.213",
+        "x": 394.41,
+        "y": 598.04
+      }
+    ],
+    "subject": "Учебная практика",
+    "room": "213",
+    "start_options": [
+      "08:15",
+      "12:20"
+    ]
+  }
+}
