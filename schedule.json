@@ -3,109 +3,17 @@
   "group": "МСР51/52",
   "date": "2026-12-04",
   "source_url": "https://ktps24.ru/upload/iblock/c80/hla3nahow2nnp7z2mfe9bapet4u9w3f6/04.12.2026-korpus-A.pdf",
-  "updated_at": "2026-12-04T00:40:10.583908+07:00",
+  "updated_at": "2026-12-04T15:59:13.777752+07:00",
   "timezone": "Asia/Krasnoyarsk",
   "available_dates": [
-    "2026-11-28",
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-05"
   ],
   "days": {
-    "2026-11-28": {
-      "date": "2026-11-28",
-      "source_url": "https://ktps24.ru/upload/iblock/d93/ow88li10v121y3gzdc4fnolovxb7j21e/28.11.2026-korpus-A.pdf",
-      "schedule": {
-        "type": "lessons",
-        "group": "МСР51/52",
-        "date": "2026-11-28",
-        "weekday": "Суббота",
-        "lessons": [
-          {
-            "pair_number": 1,
-            "unit_type": "pair",
-            "lesson_numbers": [
-              1,
-              2
-            ],
-            "start": "08:15",
-            "end": "09:15",
-            "subject": "Физкультура",
-            "room": null,
-            "mode": "in_person",
-            "raw_text": "Физкультура",
-            "parts": [
-              {
-                "subject": "Физкультура",
-                "room": null,
-                "mode": "in_person"
-              }
-            ],
-            "mini_break": null
-          },
-          {
-            "pair_number": 2,
-            "unit_type": "pair",
-            "lesson_numbers": [
-              3,
-              4
-            ],
-            "start": "09:25",
-            "end": "10:25",
-            "subject": "Биология",
-            "room": "каб. 302",
-            "mode": "in_person",
-            "raw_text": "Биология к.302",
-            "parts": [
-              {
-                "subject": "Биология",
-                "room": "каб. 302",
-                "mode": "in_person"
-              }
-            ],
-            "mini_break": null
-          },
-          {
-            "pair_number": 3,
-            "unit_type": "pair",
-            "lesson_numbers": [
-              5,
-              6
-            ],
-            "start": "10:35",
-            "end": "11:35",
-            "subject": "Безопасность жизнедеятельности",
-            "room": "каб. 403",
-            "mode": "in_person",
-            "raw_text": "Безопасность жизнедеятельности к.403",
-            "parts": [
-              {
-                "subject": "Безопасность жизнедеятельности",
-                "room": "каб. 403",
-                "mode": "in_person"
-              }
-            ],
-            "mini_break": null
-          }
-        ],
-        "remote_items": [
-          {
-            "pair_number": 4,
-            "subject": "Физика",
-            "mode": "remote",
-            "raw_text": "Физика дистанционно"
-          }
-        ],
-        "remote_count": 1,
-        "in_person_pair_count": 3,
-        "morning_event": null,
-        "lunch": null,
-        "page": 1,
-        "source_url": "https://ktps24.ru/upload/iblock/d93/ow88li10v121y3gzdc4fnolovxb7j21e/28.11.2026-korpus-A.pdf"
-      }
-    },
     "2026-11-30": {
       "date": "2026-11-30",
       "source_url": "https://ktps24.ru/upload/iblock/b17/s7su3gmdhyhplf05asv82k3mzse76x3l/30_11_2026-korpus-A.pdf",
@@ -637,6 +545,43 @@
           "12:20"
         ],
         "active_until": "12:20"
+      }
+    },
+    "2026-12-05": {
+      "date": "2026-12-05",
+      "source_url": "https://ktps24.ru/upload/iblock/bd6/w9j893pevviocz0w5rs81bn114y2zx0p/05.12.2026-korpus-A.pdf",
+      "schedule": {
+        "type": "no_lessons",
+        "group": "МСР51/52",
+        "date": "2026-12-05",
+        "weekday": "Суббота",
+        "lessons": [],
+        "remote_items": [
+          {
+            "pair_number": 1,
+            "subject": "МДК.02.01 Технология сборки, регулировки и испытания сборочных единиц, узлов и механизмов машин, оборудования, агрегатов механической, гидравлической, пневматической частей изделий машиностроения",
+            "mode": "remote",
+            "raw_text": "МДК.02.01 Технология сборки, регулировки и испытания сборочных единиц, узлов и механизмов машин, оборудования, агрегатов механической, гидравлической, пневматической частей изделий машиностроения дистанционно"
+          },
+          {
+            "pair_number": 2,
+            "subject": "Иностранный язык в профессиональной деятельности",
+            "mode": "remote",
+            "raw_text": "Иностранный язык в профессиональной деятельности дистанционно"
+          },
+          {
+            "pair_number": 3,
+            "subject": "Безопасность жизнедеятельности",
+            "mode": "remote",
+            "raw_text": "Безопасность жизнедеятельности дистанционно"
+          }
+        ],
+        "remote_count": 3,
+        "in_person_pair_count": 0,
+        "morning_event": null,
+        "lunch": null,
+        "page": 1,
+        "source_url": "https://ktps24.ru/upload/iblock/bd6/w9j893pevviocz0w5rs81bn114y2zx0p/05.12.2026-korpus-A.pdf"
       }
     }
   },
