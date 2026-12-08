@@ -1,163 +1,19 @@
 {
   "success": true,
   "group": "МСР51/52",
-  "date": "2026-12-08",
-  "source_url": "https://ktps24.ru/upload/iblock/997/u0domac8qn1t9gdjt0qbqgpn21nml5qv/08.12.2026-korpus-A_1.pdf",
-  "updated_at": "2026-12-08T15:56:46.635176+07:00",
+  "date": "2026-12-09",
+  "source_url": "https://ktps24.ru/upload/iblock/42f/n9sc7mmzjzj61o2o02jjprgmgekdi6jc/09.12.2026-korpus-A.pdf",
+  "updated_at": "2026-12-08T17:05:42.814171+07:00",
   "timezone": "Asia/Krasnoyarsk",
   "available_dates": [
-    "2026-12-02",
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
   "days": {
-    "2026-12-02": {
-      "date": "2026-12-02",
-      "source_url": "https://ktps24.ru/upload/iblock/2f8/4oxm3wcys5v8ry831gl5uj5pyo2z4ot7/02.12.2026-korpus-A.pdf",
-      "schedule": {
-        "type": "lessons",
-        "group": "МСР51/52",
-        "date": "2026-12-02",
-        "weekday": "Среда",
-        "lessons": [
-          {
-            "pair_number": 1,
-            "unit_type": "pair",
-            "lesson_numbers": [
-              1,
-              2
-            ],
-            "start": "08:30",
-            "end": "10:05",
-            "subject": "Безопасность жизнедеятельности",
-            "room": "каб. 303",
-            "mode": "in_person",
-            "raw_text": "Безопасность жизнедеятельности к.303 | Безопасность жизнедеятельности к.303",
-            "parts": [
-              {
-                "lesson_number": 1,
-                "start": "08:30",
-                "end": "09:15",
-                "subject": "Безопасность жизнедеятельности",
-                "room": "каб. 303",
-                "mode": "in_person",
-                "raw_text": "Безопасность жизнедеятельности к.303"
-              },
-              {
-                "lesson_number": 2,
-                "start": "09:20",
-                "end": "10:05",
-                "subject": "Безопасность жизнедеятельности",
-                "room": "каб. 303",
-                "mode": "in_person",
-                "raw_text": "Безопасность жизнедеятельности к.303"
-              }
-            ],
-            "mini_break": {
-              "start": "09:15",
-              "end": "09:20",
-              "duration_minutes": 5
-            }
-          },
-          {
-            "pair_number": 2,
-            "unit_type": "pair",
-            "lesson_numbers": [
-              3,
-              4
-            ],
-            "start": "10:15",
-            "end": "11:50",
-            "subject": "Математика",
-            "room": "каб. 104",
-            "mode": "in_person",
-            "raw_text": "Математика к.104 | Математика к.104",
-            "parts": [
-              {
-                "lesson_number": 3,
-                "start": "10:15",
-                "end": "11:00",
-                "subject": "Математика",
-                "room": "каб. 104",
-                "mode": "in_person",
-                "raw_text": "Математика к.104"
-              },
-              {
-                "lesson_number": 4,
-                "start": "11:05",
-                "end": "11:50",
-                "subject": "Математика",
-                "room": "каб. 104",
-                "mode": "in_person",
-                "raw_text": "Математика к.104"
-              }
-            ],
-            "mini_break": {
-              "start": "11:00",
-              "end": "11:05",
-              "duration_minutes": 5
-            }
-          },
-          {
-            "pair_number": 3,
-            "unit_type": "pair",
-            "lesson_numbers": [
-              5,
-              6
-            ],
-            "start": "12:20",
-            "end": "13:55",
-            "subject": "Биология",
-            "room": "каб. 302",
-            "mode": "in_person",
-            "raw_text": "Биология к.302 | Биология к.302",
-            "parts": [
-              {
-                "lesson_number": 5,
-                "start": "12:20",
-                "end": "13:05",
-                "subject": "Биология",
-                "room": "каб. 302",
-                "mode": "in_person",
-                "raw_text": "Биология к.302"
-              },
-              {
-                "lesson_number": 6,
-                "start": "13:10",
-                "end": "13:55",
-                "subject": "Биология",
-                "room": "каб. 302",
-                "mode": "in_person",
-                "raw_text": "Биология к.302"
-              }
-            ],
-            "mini_break": {
-              "start": "13:05",
-              "end": "13:10",
-              "duration_minutes": 5
-            }
-          }
-        ],
-        "remote_items": [],
-        "remote_count": 0,
-        "in_person_pair_count": 3,
-        "morning_event": {
-          "title": "Время мастера",
-          "start": "08:15",
-          "end": "08:30"
-        },
-        "lunch": {
-          "start": "11:50",
-          "end": "12:20",
-          "duration_minutes": 30
-        },
-        "page": 1,
-        "source_url": "https://ktps24.ru/upload/iblock/2f8/4oxm3wcys5v8ry831gl5uj5pyo2z4ot7/02.12.2026-korpus-A.pdf"
-      }
-    },
     "2026-12-03": {
       "date": "2026-12-03",
       "source_url": "https://ktps24.ru/upload/iblock/e50/0xowmdbsx2o1ri6hcgk7fvanc9lj34cv/03.12.2026-korpus-A.pdf",
@@ -631,53 +487,127 @@
         "page": 1,
         "source_url": "https://ktps24.ru/upload/iblock/997/u0domac8qn1t9gdjt0qbqgpn21nml5qv/08.12.2026-korpus-A_1.pdf"
       }
+    },
+    "2026-12-09": {
+      "date": "2026-12-09",
+      "source_url": "https://ktps24.ru/upload/iblock/42f/n9sc7mmzjzj61o2o02jjprgmgekdi6jc/09.12.2026-korpus-A.pdf",
+      "schedule": {
+        "type": "lessons",
+        "group": "МСР51/52",
+        "date": "2026-12-09",
+        "weekday": "Среда",
+        "lessons": [
+          {
+            "pair_number": 2,
+            "unit_type": "pair",
+            "lesson_numbers": [
+              3,
+              4
+            ],
+            "start": "10:15",
+            "end": "11:50",
+            "subject": "Физика",
+            "room": "каб. 305",
+            "mode": "in_person",
+            "raw_text": "Физика к.305 | Физика к.305",
+            "parts": [
+              {
+                "lesson_number": 3,
+                "start": "10:15",
+                "end": "11:00",
+                "subject": "Физика",
+                "room": "каб. 305",
+                "mode": "in_person",
+                "raw_text": "Физика к.305"
+              },
+              {
+                "lesson_number": 4,
+                "start": "11:05",
+                "end": "11:50",
+                "subject": "Физика",
+                "room": "каб. 305",
+                "mode": "in_person",
+                "raw_text": "Физика к.305"
+              }
+            ],
+            "mini_break": {
+              "start": "11:00",
+              "end": "11:05",
+              "duration_minutes": 5
+            }
+          },
+          {
+            "pair_number": 3,
+            "unit_type": "pair",
+            "lesson_numbers": [
+              5,
+              6
+            ],
+            "start": "12:20",
+            "end": "13:55",
+            "subject": "Иностранный язык в профессиональной деятельности",
+            "room": "каб. 404",
+            "mode": "in_person",
+            "raw_text": "Иностранный язык в профессиональной деятельности к.404 | Иностранный язык в профессиональной деятельности к.404",
+            "parts": [
+              {
+                "lesson_number": 5,
+                "start": "12:20",
+                "end": "13:05",
+                "subject": "Иностранный язык в профессиональной деятельности",
+                "room": "каб. 404",
+                "mode": "in_person",
+                "raw_text": "Иностранный язык в профессиональной деятельности к.404"
+              },
+              {
+                "lesson_number": 6,
+                "start": "13:10",
+                "end": "13:55",
+                "subject": "Иностранный язык в профессиональной деятельности",
+                "room": "каб. 404",
+                "mode": "in_person",
+                "raw_text": "Иностранный язык в профессиональной деятельности к.404"
+              }
+            ],
+            "mini_break": {
+              "start": "13:05",
+              "end": "13:10",
+              "duration_minutes": 5
+            }
+          }
+        ],
+        "remote_items": [
+          {
+            "lesson_number": 1,
+            "pair_number": 1,
+            "subject": "Физика",
+            "mode": "remote",
+            "raw_text": "Физика дистанционно"
+          }
+        ],
+        "remote_count": 1,
+        "in_person_pair_count": 2,
+        "morning_event": {
+          "title": "Время мастера",
+          "start": "08:15",
+          "end": "08:30"
+        },
+        "lunch": {
+          "start": "11:50",
+          "end": "12:20",
+          "duration_minutes": 30
+        },
+        "page": 1,
+        "source_url": "https://ktps24.ru/upload/iblock/42f/n9sc7mmzjzj61o2o02jjprgmgekdi6jc/09.12.2026-korpus-A.pdf"
+      }
     }
   },
   "schedule": {
     "type": "lessons",
     "group": "МСР51/52",
-    "date": "2026-12-08",
-    "weekday": "Вторник",
+    "date": "2026-12-09",
+    "weekday": "Среда",
     "lessons": [
-      {
-        "pair_number": 1,
-        "unit_type": "pair",
-        "lesson_numbers": [
-          1,
-          2
-        ],
-        "start": "08:30",
-        "end": "10:05",
-        "subject": "Безопасность жизнедеятельности",
-        "room": "каб. 303",
-        "mode": "in_person",
-        "raw_text": "Безопасность жизнедеятельности к.303 | Безопасность жизнедеятельности к.303",
-        "parts": [
-          {
-            "lesson_number": 1,
-            "start": "08:30",
-            "end": "09:15",
-            "subject": "Безопасность жизнедеятельности",
-            "room": "каб. 303",
-            "mode": "in_person",
-            "raw_text": "Безопасность жизнедеятельности к.303"
-          },
-          {
-            "lesson_number": 2,
-            "start": "09:20",
-            "end": "10:05",
-            "subject": "Безопасность жизнедеятельности",
-            "room": "каб. 303",
-            "mode": "in_person",
-            "raw_text": "Безопасность жизнедеятельности к.303"
-          }
-        ],
-        "mini_break": {
-          "start": "09:15",
-          "end": "09:20",
-          "duration_minutes": 5
-        }
-      },
       {
         "pair_number": 2,
         "unit_type": "pair",
@@ -687,28 +617,28 @@
         ],
         "start": "10:15",
         "end": "11:50",
-        "subject": "Иностранный язык в профессиональной деятельности",
-        "room": "каб. 404",
+        "subject": "Физика",
+        "room": "каб. 305",
         "mode": "in_person",
-        "raw_text": "Иностранный язык в профессиональной деятельности к.404 | Иностранный язык в профессиональной деятельности к.404",
+        "raw_text": "Физика к.305 | Физика к.305",
         "parts": [
           {
             "lesson_number": 3,
             "start": "10:15",
             "end": "11:00",
-            "subject": "Иностранный язык в профессиональной деятельности",
-            "room": "каб. 404",
+            "subject": "Физика",
+            "room": "каб. 305",
             "mode": "in_person",
-            "raw_text": "Иностранный язык в профессиональной деятельности к.404"
+            "raw_text": "Физика к.305"
           },
           {
             "lesson_number": 4,
             "start": "11:05",
             "end": "11:50",
-            "subject": "Иностранный язык в профессиональной деятельности",
-            "room": "каб. 404",
+            "subject": "Физика",
+            "room": "каб. 305",
             "mode": "in_person",
-            "raw_text": "Иностранный язык в профессиональной деятельности к.404"
+            "raw_text": "Физика к.305"
           }
         ],
         "mini_break": {
@@ -726,28 +656,28 @@
         ],
         "start": "12:20",
         "end": "13:55",
-        "subject": "МДК.02.01 Технология сборки, регулировки и испытания сборочных единиц, узлов и механизмов машин, оборудования, агрегатов механической, гидравлической, пневматической частей изделий машиностроения",
-        "room": "каб. 206",
+        "subject": "Иностранный язык в профессиональной деятельности",
+        "room": "каб. 404",
         "mode": "in_person",
-        "raw_text": "МДК.02.01 Технология сборки, регулировки и испытания сборочных единиц, узлов и механизмов машин, оборудования, агрегатов механической, гидравлической, пневматической частей изделий машиностроения к.206 | МДК.02.01 Технология сборки, регулировки и испытания сборочных единиц, узлов и механизмов машин, оборудования, агрегатов механической, гидравлической, пневматической частей изделий машиностроения к.206",
+        "raw_text": "Иностранный язык в профессиональной деятельности к.404 | Иностранный язык в профессиональной деятельности к.404",
         "parts": [
           {
             "lesson_number": 5,
             "start": "12:20",
             "end": "13:05",
-            "subject": "МДК.02.01 Технология сборки, регулировки и испытания сборочных единиц, узлов и механизмов машин, оборудования, агрегатов механической, гидравлической, пневматической частей изделий машиностроения",
-            "room": "каб. 206",
+            "subject": "Иностранный язык в профессиональной деятельности",
+            "room": "каб. 404",
             "mode": "in_person",
-            "raw_text": "МДК.02.01 Технология сборки, регулировки и испытания сборочных единиц, узлов и механизмов машин, оборудования, агрегатов механической, гидравлической, пневматической частей изделий машиностроения к.206"
+            "raw_text": "Иностранный язык в профессиональной деятельности к.404"
           },
           {
             "lesson_number": 6,
             "start": "13:10",
             "end": "13:55",
-            "subject": "МДК.02.01 Технология сборки, регулировки и испытания сборочных единиц, узлов и механизмов машин, оборудования, агрегатов механической, гидравлической, пневматической частей изделий машиностроения",
-            "room": "каб. 206",
+            "subject": "Иностранный язык в профессиональной деятельности",
+            "room": "каб. 404",
             "mode": "in_person",
-            "raw_text": "МДК.02.01 Технология сборки, регулировки и испытания сборочных единиц, узлов и механизмов машин, оборудования, агрегатов механической, гидравлической, пневматической частей изделий машиностроения к.206"
+            "raw_text": "Иностранный язык в профессиональной деятельности к.404"
           }
         ],
         "mini_break": {
@@ -757,11 +687,19 @@
         }
       }
     ],
-    "remote_items": [],
-    "remote_count": 0,
-    "in_person_pair_count": 3,
+    "remote_items": [
+      {
+        "lesson_number": 1,
+        "pair_number": 1,
+        "subject": "Физика",
+        "mode": "remote",
+        "raw_text": "Физика дистанционно"
+      }
+    ],
+    "remote_count": 1,
+    "in_person_pair_count": 2,
     "morning_event": {
-      "title": "Политинформация",
+      "title": "Время мастера",
       "start": "08:15",
       "end": "08:30"
     },
@@ -771,7 +709,7 @@
       "duration_minutes": 30
     },
     "page": 1,
-    "source_url": "https://ktps24.ru/upload/iblock/997/u0domac8qn1t9gdjt0qbqgpn21nml5qv/08.12.2026-korpus-A_1.pdf"
+    "source_url": "https://ktps24.ru/upload/iblock/42f/n9sc7mmzjzj61o2o02jjprgmgekdi6jc/09.12.2026-korpus-A.pdf"
   },
   "parse_errors": []
 }
