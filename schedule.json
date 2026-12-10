@@ -3,36 +3,17 @@
   "group": "МСР51/52",
   "date": "2026-12-10",
   "source_url": "https://ktps24.ru/upload/iblock/8a1/ux3xu3w7wykdjouy8vvv2a2i3ncnv2lx/10.12.2026-korpus-A.pdf",
-  "updated_at": "2026-12-09T23:51:53.395635+07:00",
+  "updated_at": "2026-12-10T16:56:46.232857+07:00",
   "timezone": "Asia/Krasnoyarsk",
   "available_dates": [
-    "2026-12-04",
     "2026-12-05",
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
   ],
   "days": {
-    "2026-12-04": {
-      "date": "2026-12-04",
-      "source_url": "https://ktps24.ru/upload/iblock/c80/hla3nahow2nnp7z2mfe9bapet4u9w3f6/04.12.2026-korpus-A.pdf",
-      "schedule": {
-        "type": "practice",
-        "group": "МСР51/52",
-        "subject": "Учебная практика",
-        "room": "каб. 213",
-        "raw_text": "МСР51/52 Учебная практика к.213",
-        "page": 1,
-        "date": "2026-12-04",
-        "source_url": "https://ktps24.ru/upload/iblock/c80/hla3nahow2nnp7z2mfe9bapet4u9w3f6/04.12.2026-korpus-A.pdf",
-        "start_options": [
-          "08:15",
-          "12:20"
-        ],
-        "active_until": "12:20"
-      }
-    },
     "2026-12-05": {
       "date": "2026-12-05",
       "source_url": "https://ktps24.ru/upload/iblock/bd6/w9j893pevviocz0w5rs81bn114y2zx0p/05.12.2026-korpus-A.pdf",
@@ -607,6 +588,25 @@
         },
         "page": 1,
         "source_url": "https://ktps24.ru/upload/iblock/8a1/ux3xu3w7wykdjouy8vvv2a2i3ncnv2lx/10.12.2026-korpus-A.pdf"
+      }
+    },
+    "2026-12-11": {
+      "date": "2026-12-11",
+      "source_url": "https://ktps24.ru/upload/iblock/7d1/sgsck74lhaih9c37o1532mxnupei46zl/11.12.2026-korpus-A.pdf",
+      "schedule": {
+        "type": "practice",
+        "group": "МСР51/52",
+        "subject": "Учебная практика",
+        "room": "каб. 213",
+        "raw_text": "МСР51/52 Учебная практика к.213",
+        "page": 1,
+        "date": "2026-12-11",
+        "source_url": "https://ktps24.ru/upload/iblock/7d1/sgsck74lhaih9c37o1532mxnupei46zl/11.12.2026-korpus-A.pdf",
+        "start_options": [
+          "08:15",
+          "12:20"
+        ],
+        "active_until": "12:20"
       }
     }
   },
