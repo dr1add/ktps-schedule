@@ -1,9 +1,9 @@
 {
   "success": true,
   "group": "МСР51/52",
-  "date": "2026-12-11",
-  "source_url": "https://ktps24.ru/upload/iblock/7d1/sgsck74lhaih9c37o1532mxnupei46zl/11.12.2026-korpus-A.pdf",
-  "updated_at": "2026-12-11T16:42:58.534048+07:00",
+  "date": "2026-12-12",
+  "source_url": "https://ktps24.ru/upload/iblock/e0f/fcj9e667xm6sopjnq5eo501oj5ystz78/12.12.2026-korpus-A.pdf",
+  "updated_at": "2026-12-11T18:18:41.672680+07:00",
   "timezone": "Asia/Krasnoyarsk",
   "available_dates": [
     "2026-12-07",
@@ -611,19 +611,37 @@
     }
   },
   "schedule": {
-    "type": "practice",
+    "type": "no_lessons",
     "group": "МСР51/52",
-    "subject": "Учебная практика",
-    "room": "каб. 213",
-    "raw_text": "МСР51/52 Учебная практика к.213",
-    "page": 1,
-    "date": "2026-12-11",
-    "source_url": "https://ktps24.ru/upload/iblock/7d1/sgsck74lhaih9c37o1532mxnupei46zl/11.12.2026-korpus-A.pdf",
-    "start_options": [
-      "08:15",
-      "12:20"
+    "date": "2026-12-12",
+    "weekday": "Суббота",
+    "lessons": [],
+    "remote_items": [
+      {
+        "pair_number": 1,
+        "subject": "МДК.02.01 Технология сборки, регулировки и испытания сборочных единиц, узлов и механизмов машин, оборудования, агрегатов механической, гидравлической, пневматической частей изделий машиностроения",
+        "mode": "remote",
+        "raw_text": "МДК.02.01 Технология сборки, регулировки и испытания сборочных единиц, узлов и механизмов машин, оборудования, агрегатов механической, гидравлической, пневматической частей изделий машиностроения дистанционно"
+      },
+      {
+        "pair_number": 2,
+        "subject": "Иностранный язык в профессиональной деятельности",
+        "mode": "remote",
+        "raw_text": "Иностранный язык в профессиональной деятельности дистанционно"
+      },
+      {
+        "pair_number": 3,
+        "subject": "Физика",
+        "mode": "remote",
+        "raw_text": "Физика дистанционно"
+      }
     ],
-    "active_until": "12:20"
+    "remote_count": 3,
+    "in_person_pair_count": 0,
+    "morning_event": null,
+    "lunch": null,
+    "page": 1,
+    "source_url": "https://ktps24.ru/upload/iblock/e0f/fcj9e667xm6sopjnq5eo501oj5ystz78/12.12.2026-korpus-A.pdf"
   },
   "parse_errors": []
 }
