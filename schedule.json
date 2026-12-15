@@ -3,130 +3,17 @@
   "group": "МСР51/52",
   "date": "2026-12-15",
   "source_url": "https://ktps24.ru/upload/iblock/eff/6e1ulxxuk70g00o35xgoql7ygirigquv/15.12.2026-korpus-A.pdf",
-  "updated_at": "2026-12-14T23:07:13.727107+07:00",
+  "updated_at": "2026-12-15T16:53:07.805902+07:00",
   "timezone": "Asia/Krasnoyarsk",
   "available_dates": [
-    "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
   "days": {
-    "2026-12-09": {
-      "date": "2026-12-09",
-      "source_url": "https://ktps24.ru/upload/iblock/42f/n9sc7mmzjzj61o2o02jjprgmgekdi6jc/09.12.2026-korpus-A.pdf",
-      "schedule": {
-        "type": "lessons",
-        "group": "МСР51/52",
-        "date": "2026-12-09",
-        "weekday": "Среда",
-        "lessons": [
-          {
-            "pair_number": 2,
-            "unit_type": "pair",
-            "lesson_numbers": [
-              3,
-              4
-            ],
-            "start": "10:15",
-            "end": "11:50",
-            "subject": "Физика",
-            "room": "каб. 305",
-            "mode": "in_person",
-            "raw_text": "Физика к.305 | Физика к.305",
-            "parts": [
-              {
-                "lesson_number": 3,
-                "start": "10:15",
-                "end": "11:00",
-                "subject": "Физика",
-                "room": "каб. 305",
-                "mode": "in_person",
-                "raw_text": "Физика к.305"
-              },
-              {
-                "lesson_number": 4,
-                "start": "11:05",
-                "end": "11:50",
-                "subject": "Физика",
-                "room": "каб. 305",
-                "mode": "in_person",
-                "raw_text": "Физика к.305"
-              }
-            ],
-            "mini_break": {
-              "start": "11:00",
-              "end": "11:05",
-              "duration_minutes": 5
-            }
-          },
-          {
-            "pair_number": 3,
-            "unit_type": "pair",
-            "lesson_numbers": [
-              5,
-              6
-            ],
-            "start": "12:20",
-            "end": "13:55",
-            "subject": "Иностранный язык в профессиональной деятельности",
-            "room": "каб. 404",
-            "mode": "in_person",
-            "raw_text": "Иностранный язык в профессиональной деятельности к.404 | Иностранный язык в профессиональной деятельности к.404",
-            "parts": [
-              {
-                "lesson_number": 5,
-                "start": "12:20",
-                "end": "13:05",
-                "subject": "Иностранный язык в профессиональной деятельности",
-                "room": "каб. 404",
-                "mode": "in_person",
-                "raw_text": "Иностранный язык в профессиональной деятельности к.404"
-              },
-              {
-                "lesson_number": 6,
-                "start": "13:10",
-                "end": "13:55",
-                "subject": "Иностранный язык в профессиональной деятельности",
-                "room": "каб. 404",
-                "mode": "in_person",
-                "raw_text": "Иностранный язык в профессиональной деятельности к.404"
-              }
-            ],
-            "mini_break": {
-              "start": "13:05",
-              "end": "13:10",
-              "duration_minutes": 5
-            }
-          }
-        ],
-        "remote_items": [
-          {
-            "lesson_number": 1,
-            "pair_number": 1,
-            "subject": "Физика",
-            "mode": "remote",
-            "raw_text": "Физика дистанционно"
-          }
-        ],
-        "remote_count": 1,
-        "in_person_pair_count": 2,
-        "morning_event": {
-          "title": "Время мастера",
-          "start": "08:15",
-          "end": "08:30"
-        },
-        "lunch": {
-          "start": "11:50",
-          "end": "12:20",
-          "duration_minutes": 30
-        },
-        "page": 1,
-        "source_url": "https://ktps24.ru/upload/iblock/42f/n9sc7mmzjzj61o2o02jjprgmgekdi6jc/09.12.2026-korpus-A.pdf"
-      }
-    },
     "2026-12-10": {
       "date": "2026-12-10",
       "source_url": "https://ktps24.ru/upload/iblock/8a1/ux3xu3w7wykdjouy8vvv2a2i3ncnv2lx/10.12.2026-korpus-A.pdf",
@@ -605,6 +492,119 @@
         },
         "page": 1,
         "source_url": "https://ktps24.ru/upload/iblock/eff/6e1ulxxuk70g00o35xgoql7ygirigquv/15.12.2026-korpus-A.pdf"
+      }
+    },
+    "2026-12-16": {
+      "date": "2026-12-16",
+      "source_url": "https://ktps24.ru/upload/iblock/96a/9e3y5r2iw3s8oc54atulhg0plkhwqsgp/16.12.2026-korpus-A.pdf",
+      "schedule": {
+        "type": "lessons",
+        "group": "МСР51/52",
+        "date": "2026-12-16",
+        "weekday": "Среда",
+        "lessons": [
+          {
+            "pair_number": 1,
+            "unit_type": "pair",
+            "lesson_numbers": [
+              1,
+              2
+            ],
+            "start": "08:30",
+            "end": "10:05",
+            "subject": "Физика",
+            "room": "каб. 302",
+            "mode": "in_person",
+            "raw_text": "Физика к.302 | Физика к.302",
+            "parts": [
+              {
+                "lesson_number": 1,
+                "start": "08:30",
+                "end": "09:15",
+                "subject": "Физика",
+                "room": "каб. 302",
+                "mode": "in_person",
+                "raw_text": "Физика к.302"
+              },
+              {
+                "lesson_number": 2,
+                "start": "09:20",
+                "end": "10:05",
+                "subject": "Физика",
+                "room": "каб. 302",
+                "mode": "in_person",
+                "raw_text": "Физика к.302"
+              }
+            ],
+            "mini_break": {
+              "start": "09:15",
+              "end": "09:20",
+              "duration_minutes": 5
+            }
+          },
+          {
+            "pair_number": 2,
+            "unit_type": "pair",
+            "lesson_numbers": [
+              3,
+              4
+            ],
+            "start": "10:15",
+            "end": "11:50",
+            "subject": "Иностранный язык в профессиональной деятельности",
+            "room": "каб. 404",
+            "mode": "in_person",
+            "raw_text": "Иностранный язык в профессиональной деятельности к.404 | Иностранный язык в профессиональной деятельности к.404",
+            "parts": [
+              {
+                "lesson_number": 3,
+                "start": "10:15",
+                "end": "11:00",
+                "subject": "Иностранный язык в профессиональной деятельности",
+                "room": "каб. 404",
+                "mode": "in_person",
+                "raw_text": "Иностранный язык в профессиональной деятельности к.404"
+              },
+              {
+                "lesson_number": 4,
+                "start": "11:05",
+                "end": "11:50",
+                "subject": "Иностранный язык в профессиональной деятельности",
+                "room": "каб. 404",
+                "mode": "in_person",
+                "raw_text": "Иностранный язык в профессиональной деятельности к.404"
+              }
+            ],
+            "mini_break": {
+              "start": "11:00",
+              "end": "11:05",
+              "duration_minutes": 5
+            }
+          }
+        ],
+        "remote_items": [
+          {
+            "lesson_number": 5,
+            "pair_number": 3,
+            "subject": "Физика",
+            "mode": "remote",
+            "raw_text": "Физика дистанционно"
+          }
+        ],
+        "remote_count": 1,
+        "in_person_pair_count": 2,
+        "morning_event": {
+          "title": "Время мастера",
+          "start": "08:15",
+          "end": "08:30"
+        },
+        "lunch": {
+          "start": "11:50",
+          "end": "12:20",
+          "duration_minutes": 30
+        },
+        "page": 1,
+        "source_url": "https://ktps24.ru/upload/iblock/96a/9e3y5r2iw3s8oc54atulhg0plkhwqsgp/16.12.2026-korpus-A.pdf"
       }
     }
   },
