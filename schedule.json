@@ -1,56 +1,19 @@
 {
   "success": true,
   "group": "МСР51/52",
-  "date": "2026-12-18",
-  "source_url": "https://ktps24.ru/upload/iblock/21e/yf4t4dk9fdy64st1s2bkhplfvhrkx5gc/18.12.2026-korpus-A_1.pdf",
-  "updated_at": "2026-12-18T02:31:17.232931+07:00",
+  "date": "2026-12-19",
+  "source_url": "https://ktps24.ru/upload/iblock/c02/mbaivo3bxd9myk52n3cly7n3ow5zw6ix/19.12.2026-korpus-A.pdf",
+  "updated_at": "2026-12-18T21:42:24.574485+07:00",
   "timezone": "Asia/Krasnoyarsk",
   "available_dates": [
-    "2026-12-12",
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
   ],
   "days": {
-    "2026-12-12": {
-      "date": "2026-12-12",
-      "source_url": "https://ktps24.ru/upload/iblock/e0f/fcj9e667xm6sopjnq5eo501oj5ystz78/12.12.2026-korpus-A.pdf",
-      "schedule": {
-        "type": "no_lessons",
-        "group": "МСР51/52",
-        "date": "2026-12-12",
-        "weekday": "Суббота",
-        "lessons": [],
-        "remote_items": [
-          {
-            "pair_number": 1,
-            "subject": "МДК.02.01 Технология сборки, регулировки и испытания сборочных единиц, узлов и механизмов машин, оборудования, агрегатов механической, гидравлической, пневматической частей изделий машиностроения",
-            "mode": "remote",
-            "raw_text": "МДК.02.01 Технология сборки, регулировки и испытания сборочных единиц, узлов и механизмов машин, оборудования, агрегатов механической, гидравлической, пневматической частей изделий машиностроения дистанционно"
-          },
-          {
-            "pair_number": 2,
-            "subject": "Иностранный язык в профессиональной деятельности",
-            "mode": "remote",
-            "raw_text": "Иностранный язык в профессиональной деятельности дистанционно"
-          },
-          {
-            "pair_number": 3,
-            "subject": "Физика",
-            "mode": "remote",
-            "raw_text": "Физика дистанционно"
-          }
-        ],
-        "remote_count": 3,
-        "in_person_pair_count": 0,
-        "morning_event": null,
-        "lunch": null,
-        "page": 1,
-        "source_url": "https://ktps24.ru/upload/iblock/e0f/fcj9e667xm6sopjnq5eo501oj5ystz78/12.12.2026-korpus-A.pdf"
-      }
-    },
     "2026-12-14": {
       "date": "2026-12-14",
       "source_url": "https://ktps24.ru/upload/iblock/02a/3frt24rhjf8qci9644sspmvt3tjb9vhd/14.12.2026-korpus-A.pdf",
@@ -598,17 +561,36 @@
         ],
         "active_until": "12:20"
       }
+    },
+    "2026-12-19": {
+      "date": "2026-12-19",
+      "source_url": "https://ktps24.ru/upload/iblock/c02/mbaivo3bxd9myk52n3cly7n3ow5zw6ix/19.12.2026-korpus-A.pdf",
+      "schedule": {
+        "type": "practice",
+        "group": "МСР51/52",
+        "subject": "Учебная практика",
+        "room": "каб. 214",
+        "raw_text": "МСР51/52 Учебная практика к.214",
+        "page": 1,
+        "date": "2026-12-19",
+        "source_url": "https://ktps24.ru/upload/iblock/c02/mbaivo3bxd9myk52n3cly7n3ow5zw6ix/19.12.2026-korpus-A.pdf",
+        "start_options": [
+          "08:15",
+          "12:20"
+        ],
+        "active_until": "12:20"
+      }
     }
   },
   "schedule": {
     "type": "practice",
     "group": "МСР51/52",
     "subject": "Учебная практика",
-    "room": "каб. 213",
-    "raw_text": "МСР51/52 Учебная практика к.213",
+    "room": "каб. 214",
+    "raw_text": "МСР51/52 Учебная практика к.214",
     "page": 1,
-    "date": "2026-12-18",
-    "source_url": "https://ktps24.ru/upload/iblock/21e/yf4t4dk9fdy64st1s2bkhplfvhrkx5gc/18.12.2026-korpus-A_1.pdf",
+    "date": "2026-12-19",
+    "source_url": "https://ktps24.ru/upload/iblock/c02/mbaivo3bxd9myk52n3cly7n3ow5zw6ix/19.12.2026-korpus-A.pdf",
     "start_options": [
       "08:15",
       "12:20"
