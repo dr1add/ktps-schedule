@@ -1,123 +1,19 @@
 {
   "success": true,
   "group": "МСР51/52",
-  "date": "2026-12-22",
-  "source_url": "https://ktps24.ru/upload/iblock/6e4/47wxigez2fs8dop6z2yqfs38hgl338am/22.12.2026-korpus-A.pdf",
-  "updated_at": "2026-12-21T19:25:19.300375+07:00",
+  "date": "2026-12-23",
+  "source_url": "https://ktps24.ru/upload/iblock/f83/e4le3yi2756vclis1hjy4uoe9jwb5cm0/23.12.2026-korpus-A.pdf",
+  "updated_at": "2026-12-22T16:37:17.914415+07:00",
   "timezone": "Asia/Krasnoyarsk",
   "available_dates": [
-    "2026-12-16",
     "2026-12-17",
     "2026-12-18",
     "2026-12-19",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
   ],
   "days": {
-    "2026-12-16": {
-      "date": "2026-12-16",
-      "source_url": "https://ktps24.ru/upload/iblock/96a/9e3y5r2iw3s8oc54atulhg0plkhwqsgp/16.12.2026-korpus-A.pdf",
-      "schedule": {
-        "type": "lessons",
-        "group": "МСР51/52",
-        "date": "2026-12-16",
-        "weekday": "Среда",
-        "raw_text": "Физика к.302 | Физика к.302 | Иностранный язык в профессиональной деятельности к.404 | Иностранный язык в профессиональной деятельности к.404 | Физика дистанционно | Физика дистанционно",
-        "lessons": [
-          {
-            "pair_number": 1,
-            "start": "08:30",
-            "end": "10:05",
-            "subject": "Физика",
-            "room": "каб. 302",
-            "mode": "in_person",
-            "parts": [
-              {
-                "lesson_number": 1,
-                "start": "08:30",
-                "end": "09:15",
-                "subject": "Физика",
-                "room": "каб. 302",
-                "mode": "in_person",
-                "raw_text": "Физика к.302"
-              },
-              {
-                "lesson_number": 2,
-                "start": "09:20",
-                "end": "10:05",
-                "subject": "Физика",
-                "room": "каб. 302",
-                "mode": "in_person",
-                "raw_text": "Физика к.302"
-              }
-            ],
-            "raw_text": "Физика к.302 | Физика к.302",
-            "mini_break": {
-              "start": "09:15",
-              "end": "09:20"
-            }
-          },
-          {
-            "pair_number": 2,
-            "start": "10:15",
-            "end": "11:50",
-            "subject": "Иностранный язык в профессиональной деятельности",
-            "room": "каб. 404",
-            "mode": "in_person",
-            "parts": [
-              {
-                "lesson_number": 3,
-                "start": "10:15",
-                "end": "11:00",
-                "subject": "Иностранный язык в профессиональной деятельности",
-                "room": "каб. 404",
-                "mode": "in_person",
-                "raw_text": "Иностранный язык в профессиональной деятельности к.404"
-              },
-              {
-                "lesson_number": 4,
-                "start": "11:05",
-                "end": "11:50",
-                "subject": "Иностранный язык в профессиональной деятельности",
-                "room": "каб. 404",
-                "mode": "in_person",
-                "raw_text": "Иностранный язык в профессиональной деятельности к.404"
-              }
-            ],
-            "raw_text": "Иностранный язык в профессиональной деятельности к.404 | Иностранный язык в профессиональной деятельности к.404",
-            "mini_break": {
-              "start": "11:00",
-              "end": "11:05"
-            }
-          }
-        ],
-        "remote_items": [
-          {
-            "pair_number": 3,
-            "lesson_number": 6,
-            "subject": "Физика",
-            "mode": "remote",
-            "raw_text": "Физика дистанционно"
-          }
-        ],
-        "remote_count": 1,
-        "in_person_pair_count": 2,
-        "morning_event": {
-          "title": "Время мастера",
-          "start": "08:15",
-          "end": "08:30"
-        },
-        "lunch": {
-          "start": "11:50",
-          "end": "12:20"
-        },
-        "page": 1,
-        "source_url": "https://ktps24.ru/upload/iblock/96a/9e3y5r2iw3s8oc54atulhg0plkhwqsgp/16.12.2026-korpus-A.pdf"
-      },
-      "parser": "628dcf710e6d52bb",
-      "etag": "\"6b2107c9-3f700\"",
-      "modified": "Tue, 15 Dec 2026 09:26:33 GMT"
-    },
     "2026-12-17": {
       "date": "2026-12-17",
       "source_url": "https://ktps24.ru/upload/iblock/93e/zeov7nlrbmm29g79z7066e3ienzh73zl/17.12.2026-korpus-A.pdf",
@@ -310,18 +206,37 @@
       "parser": "628dcf710e6d52bb",
       "etag": "\"6b28ed59-29592\"",
       "modified": "Mon, 21 Dec 2026 09:11:53 GMT"
+    },
+    "2026-12-23": {
+      "date": "2026-12-23",
+      "source_url": "https://ktps24.ru/upload/iblock/f83/e4le3yi2756vclis1hjy4uoe9jwb5cm0/23.12.2026-korpus-A.pdf",
+      "schedule": {
+        "type": "notice",
+        "group": "МСР51/52",
+        "raw_text": "12.00 Учебная практика к.214",
+        "page": 1,
+        "date": "2026-12-23",
+        "source_url": "https://ktps24.ru/upload/iblock/f83/e4le3yi2756vclis1hjy4uoe9jwb5cm0/23.12.2026-korpus-A.pdf",
+        "room": "каб. 214",
+        "start_options": [
+          "12:00"
+        ]
+      },
+      "parser": "628dcf710e6d52bb",
+      "etag": "\"6b2a3f2d-3dfa2\"",
+      "modified": "Tue, 22 Dec 2026 09:13:17 GMT"
     }
   },
   "schedule": {
     "type": "notice",
     "group": "МСР51/52",
-    "raw_text": "13.00 Учебная практика к.214",
+    "raw_text": "12.00 Учебная практика к.214",
     "page": 1,
-    "date": "2026-12-22",
-    "source_url": "https://ktps24.ru/upload/iblock/6e4/47wxigez2fs8dop6z2yqfs38hgl338am/22.12.2026-korpus-A.pdf",
+    "date": "2026-12-23",
+    "source_url": "https://ktps24.ru/upload/iblock/f83/e4le3yi2756vclis1hjy4uoe9jwb5cm0/23.12.2026-korpus-A.pdf",
     "room": "каб. 214",
     "start_options": [
-      "13:00"
+      "12:00"
     ]
   },
   "parse_errors": []
