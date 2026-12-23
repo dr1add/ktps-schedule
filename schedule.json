@@ -1,38 +1,19 @@
 {
   "success": true,
   "group": "МСР51/52",
-  "date": "2026-12-23",
-  "source_url": "https://ktps24.ru/upload/iblock/f83/e4le3yi2756vclis1hjy4uoe9jwb5cm0/23.12.2026-korpus-A.pdf",
-  "updated_at": "2026-12-22T16:37:17.914415+07:00",
+  "date": "2026-12-24",
+  "source_url": "https://ktps24.ru/upload/iblock/eb1/qharnnop1vy9jgxevn33h24wyv12lfms/24.12.2026.pdf",
+  "updated_at": "2026-12-23T23:28:27.457274+07:00",
   "timezone": "Asia/Krasnoyarsk",
   "available_dates": [
-    "2026-12-17",
     "2026-12-18",
     "2026-12-19",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
   ],
   "days": {
-    "2026-12-17": {
-      "date": "2026-12-17",
-      "source_url": "https://ktps24.ru/upload/iblock/93e/zeov7nlrbmm29g79z7066e3ienzh73zl/17.12.2026-korpus-A.pdf",
-      "schedule": {
-        "type": "notice",
-        "group": "МСР51/52",
-        "raw_text": "Корпус Б 13.00 1-6 урок МДК.01.01 Технология слесарной обработки деталей, изготовления, сборки и ремонта приспособлений, режущего и измерительного инструмента к.209",
-        "page": 1,
-        "date": "2026-12-17",
-        "source_url": "https://ktps24.ru/upload/iblock/93e/zeov7nlrbmm29g79z7066e3ienzh73zl/17.12.2026-korpus-A.pdf",
-        "room": "Корпус Б · каб. 209",
-        "start_options": [
-          "13:00"
-        ]
-      },
-      "parser": "628dcf710e6d52bb",
-      "etag": "\"6b2255e3-3d8d1\"",
-      "modified": "Wed, 16 Dec 2026 09:12:03 GMT"
-    },
     "2026-12-18": {
       "date": "2026-12-18",
       "source_url": "https://ktps24.ru/upload/iblock/21e/yf4t4dk9fdy64st1s2bkhplfvhrkx5gc/18.12.2026-korpus-A_1.pdf",
@@ -225,18 +206,37 @@
       "parser": "628dcf710e6d52bb",
       "etag": "\"6b2a3f2d-3dfa2\"",
       "modified": "Tue, 22 Dec 2026 09:13:17 GMT"
+    },
+    "2026-12-24": {
+      "date": "2026-12-24",
+      "source_url": "https://ktps24.ru/upload/iblock/eb1/qharnnop1vy9jgxevn33h24wyv12lfms/24.12.2026.pdf",
+      "schedule": {
+        "type": "notice",
+        "group": "МСР51/52",
+        "raw_text": "Корпус Б 8.30 1-6 урок МДК.01.01 Технология слесарной обработки деталей, изготовления, сборки и ремонта приспособлений, режущего и измерительного инструмента к.209",
+        "page": 1,
+        "date": "2026-12-24",
+        "source_url": "https://ktps24.ru/upload/iblock/eb1/qharnnop1vy9jgxevn33h24wyv12lfms/24.12.2026.pdf",
+        "room": "Корпус Б · каб. 209",
+        "start_options": [
+          "08:30"
+        ]
+      },
+      "parser": "628dcf710e6d52bb",
+      "etag": "\"6b2bb3ed-3b509\"",
+      "modified": "Wed, 23 Dec 2026 11:43:41 GMT"
     }
   },
   "schedule": {
     "type": "notice",
     "group": "МСР51/52",
-    "raw_text": "12.00 Учебная практика к.214",
+    "raw_text": "Корпус Б 8.30 1-6 урок МДК.01.01 Технология слесарной обработки деталей, изготовления, сборки и ремонта приспособлений, режущего и измерительного инструмента к.209",
     "page": 1,
-    "date": "2026-12-23",
-    "source_url": "https://ktps24.ru/upload/iblock/f83/e4le3yi2756vclis1hjy4uoe9jwb5cm0/23.12.2026-korpus-A.pdf",
-    "room": "каб. 214",
+    "date": "2026-12-24",
+    "source_url": "https://ktps24.ru/upload/iblock/eb1/qharnnop1vy9jgxevn33h24wyv12lfms/24.12.2026.pdf",
+    "room": "Корпус Б · каб. 209",
     "start_options": [
-      "12:00"
+      "08:30"
     ]
   },
   "parse_errors": []
