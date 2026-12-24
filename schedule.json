@@ -1,63 +1,19 @@
 {
   "success": true,
   "group": "МСР51/52",
-  "date": "2026-12-24",
-  "source_url": "https://ktps24.ru/upload/iblock/eb1/qharnnop1vy9jgxevn33h24wyv12lfms/24.12.2026.pdf",
-  "updated_at": "2026-12-23T23:28:27.457274+07:00",
+  "date": "2026-12-25",
+  "source_url": "https://ktps24.ru/upload/iblock/085/nbl7eiim3zli72iuyosze5e1fymi930g/25.12.2026-Korpus-A.pdf",
+  "updated_at": "2026-12-24T22:36:43.192967+07:00",
   "timezone": "Asia/Krasnoyarsk",
   "available_dates": [
-    "2026-12-18",
-    "2026-12-19",
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
   ],
   "days": {
-    "2026-12-18": {
-      "date": "2026-12-18",
-      "source_url": "https://ktps24.ru/upload/iblock/21e/yf4t4dk9fdy64st1s2bkhplfvhrkx5gc/18.12.2026-korpus-A_1.pdf",
-      "schedule": {
-        "type": "practice",
-        "group": "МСР51/52",
-        "date": "2026-12-18",
-        "subject": "Учебная практика",
-        "room": "каб. 213",
-        "raw_text": "Учебная практика к.213",
-        "page": 1,
-        "source_url": "https://ktps24.ru/upload/iblock/21e/yf4t4dk9fdy64st1s2bkhplfvhrkx5gc/18.12.2026-korpus-A_1.pdf",
-        "start_options": [
-          "08:15",
-          "12:20"
-        ],
-        "active_until": "12:20"
-      },
-      "parser": "628dcf710e6d52bb",
-      "etag": "\"6b239ec6-3f9c0\"",
-      "modified": "Thu, 17 Dec 2026 08:35:18 GMT"
-    },
-    "2026-12-19": {
-      "date": "2026-12-19",
-      "source_url": "https://ktps24.ru/upload/iblock/c02/mbaivo3bxd9myk52n3cly7n3ow5zw6ix/19.12.2026-korpus-A.pdf",
-      "schedule": {
-        "type": "practice",
-        "group": "МСР51/52",
-        "date": "2026-12-19",
-        "subject": "Учебная практика",
-        "room": "каб. 214",
-        "raw_text": "Учебная практика к.214",
-        "page": 1,
-        "source_url": "https://ktps24.ru/upload/iblock/c02/mbaivo3bxd9myk52n3cly7n3ow5zw6ix/19.12.2026-korpus-A.pdf",
-        "start_options": [
-          "08:15",
-          "12:20"
-        ],
-        "active_until": "12:20"
-      },
-      "parser": "628dcf710e6d52bb",
-      "etag": "\"6b24fd0e-3dafd\"",
-      "modified": "Fri, 18 Dec 2026 09:29:50 GMT"
-    },
     "2026-12-21": {
       "date": "2026-12-21",
       "source_url": "https://ktps24.ru/upload/iblock/838/rkwkyzxmqjq3yicoymqqb34jiar53ywj/21.12.2026-korpus-A.pdf",
@@ -225,19 +181,66 @@
       "parser": "628dcf710e6d52bb",
       "etag": "\"6b2bb3ed-3b509\"",
       "modified": "Wed, 23 Dec 2026 11:43:41 GMT"
+    },
+    "2026-12-25": {
+      "date": "2026-12-25",
+      "source_url": "https://ktps24.ru/upload/iblock/085/nbl7eiim3zli72iuyosze5e1fymi930g/25.12.2026-Korpus-A.pdf",
+      "schedule": {
+        "type": "practice",
+        "group": "МСР51/52",
+        "date": "2026-12-25",
+        "subject": "Учебная практика",
+        "room": "каб. 213",
+        "raw_text": "Учебная практика к.213",
+        "page": 1,
+        "source_url": "https://ktps24.ru/upload/iblock/085/nbl7eiim3zli72iuyosze5e1fymi930g/25.12.2026-Korpus-A.pdf",
+        "start_options": [
+          "08:15",
+          "12:20"
+        ],
+        "active_until": "12:20"
+      },
+      "parser": "628dcf710e6d52bb",
+      "etag": "\"6b2cd0b3-3ccd9\"",
+      "modified": "Thu, 24 Dec 2026 07:58:43 GMT"
+    },
+    "2026-12-26": {
+      "date": "2026-12-26",
+      "source_url": "https://ktps24.ru/upload/iblock/68b/8ds9xuse19el2slb9u73gct1ebgckj31/26.12.2026-korpus-A.pdf",
+      "schedule": {
+        "type": "practice",
+        "group": "МСР51/52",
+        "date": "2026-12-26",
+        "subject": "Учебная практика",
+        "room": "каб. 213",
+        "raw_text": "Учебная практика к.213",
+        "page": 1,
+        "source_url": "https://ktps24.ru/upload/iblock/68b/8ds9xuse19el2slb9u73gct1ebgckj31/26.12.2026-korpus-A.pdf",
+        "start_options": [
+          "08:15",
+          "12:20"
+        ],
+        "active_until": "12:20"
+      },
+      "parser": "628dcf710e6d52bb",
+      "etag": "\"6b2cd158-3a809\"",
+      "modified": "Thu, 24 Dec 2026 08:01:28 GMT"
     }
   },
   "schedule": {
-    "type": "notice",
+    "type": "practice",
     "group": "МСР51/52",
-    "raw_text": "Корпус Б 8.30 1-6 урок МДК.01.01 Технология слесарной обработки деталей, изготовления, сборки и ремонта приспособлений, режущего и измерительного инструмента к.209",
+    "date": "2026-12-25",
+    "subject": "Учебная практика",
+    "room": "каб. 213",
+    "raw_text": "Учебная практика к.213",
     "page": 1,
-    "date": "2026-12-24",
-    "source_url": "https://ktps24.ru/upload/iblock/eb1/qharnnop1vy9jgxevn33h24wyv12lfms/24.12.2026.pdf",
-    "room": "Корпус Б · каб. 209",
+    "source_url": "https://ktps24.ru/upload/iblock/085/nbl7eiim3zli72iuyosze5e1fymi930g/25.12.2026-Korpus-A.pdf",
     "start_options": [
-      "08:30"
-    ]
+      "08:15",
+      "12:20"
+    ],
+    "active_until": "12:20"
   },
   "parse_errors": []
 }
