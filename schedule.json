@@ -1,9 +1,9 @@
 {
   "success": true,
   "group": "МСР51/52",
-  "date": "2026-12-25",
-  "source_url": "https://ktps24.ru/upload/iblock/085/nbl7eiim3zli72iuyosze5e1fymi930g/25.12.2026-Korpus-A.pdf",
-  "updated_at": "2026-12-24T22:36:43.192967+07:00",
+  "date": "2026-12-26",
+  "source_url": "https://ktps24.ru/upload/iblock/68b/8ds9xuse19el2slb9u73gct1ebgckj31/26.12.2026-korpus-A.pdf",
+  "updated_at": "2026-12-25T03:52:05.308852+07:00",
   "timezone": "Asia/Krasnoyarsk",
   "available_dates": [
     "2026-12-21",
@@ -230,12 +230,12 @@
   "schedule": {
     "type": "practice",
     "group": "МСР51/52",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "subject": "Учебная практика",
     "room": "каб. 213",
     "raw_text": "Учебная практика к.213",
     "page": 1,
-    "source_url": "https://ktps24.ru/upload/iblock/085/nbl7eiim3zli72iuyosze5e1fymi930g/25.12.2026-Korpus-A.pdf",
+    "source_url": "https://ktps24.ru/upload/iblock/68b/8ds9xuse19el2slb9u73gct1ebgckj31/26.12.2026-korpus-A.pdf",
     "start_options": [
       "08:15",
       "12:20"
